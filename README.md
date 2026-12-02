@@ -14,6 +14,7 @@ I build tools I want to use every day: OpenPGP utilities, Neovim frontends and c
 - [omarchy-window-ward](https://github.com/r404r/omarchy-window-ward) · An Omarchy plugin that helps prevent accidental window closes. For selected apps, the first close shortcut warns you; pressing it again on the same window confirms.
 - [omarchy-pane-ratio](https://github.com/r404r/omarchy-pane-ratio) · An Omarchy bar plugin that remembers split ratios per workspace, switches between Dwindle and Scrolling, and restores the saved ratio when a two-window Dwindle layout is safe to resize.
 - [scoop-bucket](https://github.com/r404r/scoop-bucket) · My Scoop bucket for installing an unofficial, unsigned Windows x64 portable build of RNP.
+- [OutlookQuickMove](https://github.com/r404r/OutlookQuickMove-public) · A VSTO add-in for classic Outlook on Windows that I use to organize email. Type to find a folder, then move selected messages or jump straight to the folder. It prioritizes frequently used destinations and can undo recent moves.
 
 ## Forks I maintain
 
@@ -37,6 +38,7 @@ I build tools I want to use every day: OpenPGP utilities, Neovim frontends and c
 - [omarchy-window-ward](https://github.com/r404r/omarchy-window-ward) · 防止误关窗口的 Omarchy 插件。对选定应用，第一次按关闭快捷键时会提示，再对同一窗口按一次才会关闭。
 - [omarchy-pane-ratio](https://github.com/r404r/omarchy-pane-ratio) · Omarchy 状态栏插件，可按工作区记住分屏比例、切换 Dwindle 和 Scrolling，并在符合条件的双窗口 Dwindle 布局中恢复比例。
 - [scoop-bucket](https://github.com/r404r/scoop-bucket) · 我的个人 Scoop 软件源，用于安装非官方、未签名的 Windows x64 版 RNP 便携包。
+- [OutlookQuickMove](https://github.com/r404r/OutlookQuickMove-public) · 我常用的 Windows 经典版 Outlook VSTO 插件。用键盘搜索文件夹，即可批量移动选中的邮件或直接跳转；常用文件夹优先显示，也能撤销最近的移动。
 
 ### 我维护的 Fork
 
@@ -62,6 +64,7 @@ I build tools I want to use every day: OpenPGP utilities, Neovim frontends and c
 - [omarchy-window-ward](https://github.com/r404r/omarchy-window-ward) · ウィンドウを誤って閉じるのを防ぐ Omarchy プラグインです。対象アプリでは、閉じるショートカットでまず警告し、同じウィンドウでもう一度押すと閉じます。
 - [omarchy-pane-ratio](https://github.com/r404r/omarchy-pane-ratio) · ワークスペースごとに分割比率を記憶する Omarchy のバー用プラグインです。Dwindle と Scrolling を切り替えられ、調整可能な 2 ウィンドウの Dwindle レイアウトに保存済みの比率を適用します。
 - [scoop-bucket](https://github.com/r404r/scoop-bucket) · RNP の非公式・未署名の Windows x64 向けポータブル版をインストールするための、個人用 Scoop バケットです。
+- [OutlookQuickMove](https://github.com/r404r/OutlookQuickMove-public) · メール整理に普段使っている、Windows のクラシック版 Outlook 向け VSTO アドインです。キーボードでフォルダーを検索し、選択したメールをまとめて移動したり、フォルダーを直接開いたりできます。よく使う移動先が上位に表示され、直近の移動も取り消せます。
 
 ### メンテナンスしているフォーク
 
